@@ -63,7 +63,7 @@ Legenda da coluna "curso diz agora": **fato** (fonte primária ou medido), **rel
 
 | fonte antiga | o que dizia | o que o curso diz agora | fonte (URL/data) |
 |---|---|---|---|
-| real2sim README | foto → cena → gêmeo MuJoCo com o Franka Panda; MuJoCo 3.15; medido em 14/10/2026 | roda o passo **sem modelo** (`r2s.py ver`, cena de exemplo) no venv do curso com MuJoCo 3.16.0; foto → cena (que chama modelo de visêo) só mostrado; dono do assunto é o robotica-real2sim (link) | https://linnoff88-dev.github.io/ · medido |
+| real2sim README | foto → cena → gêmeo MuJoCo com o Franka Panda; MuJoCo 3.15; medido em 14/10/2026 | roda o passo **sem modelo** (`r2s.py ver`, cena de exemplo) no venv do curso com MuJoCo 3.16.0; foto → cena (que chama modelo de visêo) só mostrado; dono do assunto é o robotica-real2sim (link) | https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/ · medido |
 | real2sim HUMANOIDES.md §1 | GR00T N1 +40 % com dados sintéticos, 780 mil trajetórias em 11 h (NVIDIA, 03/2025) | **fora** (é VLA/dados: dono vla-v72); no máximo link | — |
 | real2sim HUMANOIDES.md §3 | "1.620×" no treino do G1 no Isaac Lab, 4.096 ambientes | **fora** como número (o próprio doc diz que é conta derivada e muda com a versêo); locomoçêo em GPU é do curso 1 | — |
 | — (ausente) | — | Gaussian splatting para humanoide: Niantic Spatial + Flexion + NVIDIA e GaussGym — **relatado**, demo de fornecedor, sem sim-to-real medido em paper | PE §4 [2ª] |

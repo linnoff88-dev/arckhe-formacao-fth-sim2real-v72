@@ -1,7 +1,7 @@
 {
   "id": "formacao-fth-sim2real-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/
   "nome": "FTH 2 · Do simulador ao chêo",
   "sub": "Sim-to-real em humanoides",
   "volta": {
@@ -15,15 +15,15 @@
     "link": "Abrir o unitree_rl_lab",
     "href": "https://github.com/unitreerobotics/unitree_rl_lab"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · FTH — Formaçêo Tecnológica em Humanoides, curso 2 de 5 · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://github.com/linnoff88-dev/formacao-fth-sim2real-v72\">kit do curso no GitHub</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · FTH — Formaçêo Tecnológica em Humanoides, curso 2 de 5 · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-formacao-fth-sim2real-v72\">kit do curso no GitHub</a>",
   "videos": {
     "real2sim": {
       "titulo": "Gêmeo MuJoCo da mesa: o braço pega o cubo (clipe do robotica-real2sim)",
       "duracao": "0:10",
-      "mp4": "https://github.com/linnoff88-dev/formacao-fth-sim2real-v72/releases/download/videos-v1/real2sim-pegar-cubo.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-formacao-fth-sim2real-v72/releases/download/videos-v1/real2sim-pegar-cubo.mp4",
       "poster": "assets/video/real2sim-poster.jpg",
       "vtt": "assets/video/real2sim.vtt",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/
     }
   },
   "inicio": {
@@ -33,7 +33,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver o kit no GitHub",
-      "href": "https://github.com/linnoff88-dev/formacao-fth-sim2real-v72"
+      "href": "https://github.com/linnoff88-dev/arckhe-formacao-fth-sim2real-v72"
     },
     "capa_alt": "Robô humanoide industrial de pé no chêo de um laboratório escuro, preso a um pórtico por um cabo frouxo, com um monitor de simulaçêo ao fundo e o título Do simulador ao chêo.",
     "numeros": [

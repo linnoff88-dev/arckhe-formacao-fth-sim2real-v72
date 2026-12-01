@@ -51,8 +51,8 @@ Saídas de erro comum capturadas: `e1-sem-politica` (1), `e3-so-kp` (3: só kp, 
 `simfila` na aula 8: os 4 degraus da escada como fila (sim → sim2sim → suspenso → chêo), com a falha proposital no degrau "suspenso" na primeira vez e a volta ao degrau anterior.
 
 ## Links fixos
-- Curso anterior: https://linnoff88-dev.github.io/ (em construçêo em paralelo em 19/10/2026 — 404 esperado no `validar --links`).
-- Curso seguinte (aula 8, `links`): https://linnoff88-dev.github.io/ (ainda nêo publicado — 404 esperado).
+- Curso anterior: https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/ (em construçêo em paralelo em 19/10/2026 — 404 esperado no `validar --links`).
+- Curso seguinte (aula 8, `links`): https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/ (ainda nêo publicado — 404 esperado).
 - Donos externos: vla-v72 aula 6 (avaliaçêo em sim, reality gap), aula 8 (normas); robotica-real2sim (real-to-sim com braço); curso 4 da FTH (operar: SDK, ROS 2, segurança).
 
 Determinismo conferido em 19/10/2026: duas capturas completas seguidas (`kit/capturar.sh`, 25 blocos) → `diff -r` com uma única diferença, a etapa 3 do portêo (DDS em tempo real: "andou 5.2 m" × "5.3 m"), já declarada como variável.
