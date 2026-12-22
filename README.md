@@ -1,28 +1,32 @@
-[![arckhe-formacao-fth-sim2real-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/guia/)
-
 # arckhe-formacao-fth-sim2real-v72 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-formacao-fth-sim2real-v72](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/guia/](https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `aulas/` | Conteúdo publicado |
-| `conteudo/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
-| `kit/` | Conteúdo publicado |
+- `ATUALIZACAO.md`
+- `CLAUDE.md`
+- `PLANO.md`
+- `REVISAO.md`
+- `assets`
+- `aulas`
+- `conferir.py`
+- `conteudo`
+- `en`
+- `es`
+- `gerar.py`
+- `guia`
 
-## Navegação
+## Na mesma família (N6)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-formacao-fth-sim2real-v72/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-formacao-fth-sim2real-v72)
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-formacao-fth-sim2real-v72](https://github.com/linnoff88-dev/arckhe-formacao-fth-sim2real-v72)
+ARCKHÉ AI · [arckhe-formacao-fth-sim2real-v72](https://github.com/linnoff88-dev/arckhe-formacao-fth-sim2real-v72)
